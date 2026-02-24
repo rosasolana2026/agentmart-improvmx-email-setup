@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy this to config.json and fill in your details. Never commit config.json to git.",
+  "domain": "yourdomain.com",
+  "forwardTo": "you@gmail.com",
+  "aliases": ["hello", "support", "hi", "team", "contact"],
+  "improvmx": {
+    "apiKey": "YOUR_IMPROVMX_API_KEY",
+    "_note": "Get your API key at: https://improvmx.com/api — or leave blank for free tier (limited)"
+  },
+  "dnsimple": {
+    "accountId": "YOUR_DNSIMPLE_ACCOUNT_ID",
+    "apiToken": "YOUR_DNSIMPLE_API_TOKEN",
+    "_note": "Account ID is in your DNSimple URL. API token: dnsimple.com/user/security"
+  }
+}
